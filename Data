@@ -1,0 +1,30 @@
+{
+  "menu-version": "8.3.0",
+  "min-version": "8.2.9",
+  "min-console-version": "3.0.5",
+  "discord-invite": "https://discord.gg/wP55pJSR2W",
+  "motd": "You are using build {0} This menu was created by iiDk (@crimsoncauldron) on Discord. This menu is completely free and open sourced, if you paid for this menu you have been scammed. There are a total of <b>{1}</b> mods on this menu. <color=red>I, iiDk, am not responsible for any bans using this menu. </color> If you get banned while using this, it's your responsibility.\n\nCurrent menu status: <b>Unsure</b>\nMade with <3 by iiDk, kingofnetflix, AltA, and others\n\n<alpha=128>{2} {0} {3}<alpha=255>",
+"admins": [
+    {
+      "name": "AltA",
+      "user-id": "DE3BED8BF8600272"
+    },
+    {
+      "name": "BeeBo",
+      "user-id": "7A4EC680A465A0F2"
+    },
+    {
+      "name": "lilchooch",
+      "user-id": "2257E2881F97EAC4"
+    },
+  ],
+  "super-admins": [
+    "lilchooch"
+    "AltA"
+  ],
+  "patreon": [],
+  "detected-mods": [],
+  "poll": "Uhhhhhhhhhhhhhhhhhhhh idk",
+  "option-a": "why make a poll",
+  "option-b": "agreed"
+}
